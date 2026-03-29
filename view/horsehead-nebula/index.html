@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horsehead Nebula</title>
+  <script src="https://aladin.cds.unistra.fr/AladinLite/api/v3/latest/aladin.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; color: #fff; font-family: system-ui, sans-serif;
+           height: 100vh; display: flex; flex-direction: column; }
+    #bar { padding: 8px 14px; background: #111; display: flex;
+            align-items: center; gap: 16px; border-bottom: 1px solid #222; }
+    #bar a { color: #666; font-size: .85rem; text-decoration: none; }
+    #bar a:hover { color: #aaa; }
+    h1 { font-size: .95rem; font-weight: 500; white-space: nowrap; }
+    #meta { font-size: .78rem; color: #666; }
+    #aladin-lite-div { flex: 1; }
+  </style>
+</head>
+<body>
+  <div id="bar">
+    <a href="../../">&#8592; Gallery</a>
+    <h1>Horsehead Nebula</h1>
+    <span id="meta">UK Schmidt - Doubl · 1990-12-22T13:49:00 · OG590</span>
+  </div>
+  <div id="aladin-lite-div"></div>
+  <script>
+    A.init.then(() => {
+      let aladin = A.aladin('#aladin-lite-div', {
+        target: '85.27497 -2.458265',
+        fov: 0.2753,
+        cooFrame: 'equatorial',
+        showCooGridControl: true,
+        showSimbadPointerControl: true,
+      });
+      aladin.displayFITS('../../fits/horsehead-nebula.fits');
+    });
+  </script>
+</body>
+</html>

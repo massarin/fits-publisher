@@ -1,0 +1,17 @@
+[
+  {
+    "object": "Horsehead Nebula",
+    "slug": "horsehead-nebula",
+    "telescope": "UK Schmidt - Doubl",
+    "instrument": "Photographic Plate",
+    "date_obs": "1990-12-22T13:49:00",
+    "filter": "OG590",
+    "shape": [
+      893,
+      891
+    ],
+    "ra": 85.27497,
+    "dec": -2.458265,
+    "fov_deg": 0.2753
+  }
+]
